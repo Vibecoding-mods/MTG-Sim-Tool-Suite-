@@ -1,0 +1,7 @@
+eval600_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+eval600_seed2: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+eval600_seed3: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+eval600_seed4: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+base2000_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+add400_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+DETERMINISM: IDENTICAL in all 30 processes

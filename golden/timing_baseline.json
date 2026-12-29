@@ -1,0 +1,37 @@
+{
+ "2proc_10000_both_total_wall_s": 74.76,
+ "2proc_aggregate_games_per_s": 267.5,
+ "cpu_count": 6,
+ "platform": "Windows-11-10.0.26200-SP0",
+ "python_version": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+ "pythonhashseed": "0",
+ "runs": {
+  "1proc_2000_TTS": {
+   "games_per_s_excl_startup": 147.7,
+   "games_per_s_incl_startup": 144.4,
+   "peak_working_set_mb": 39.1,
+   "wall_s": 13.85,
+   "win_pct": "31.80"
+  },
+  "1proc_2000_Top100": {
+   "games_per_s_excl_startup": 139.3,
+   "games_per_s_incl_startup": 136.3,
+   "peak_working_set_mb": 38.9,
+   "wall_s": 14.67,
+   "win_pct": "48.45"
+  },
+  "2proc_10000_TTS": {
+   "games_per_s_incl_startup": 143.2,
+   "peak_working_set_mb": 38.8,
+   "wall_s": 69.81,
+   "win_pct": "31.59"
+  },
+  "2proc_10000_Top100": {
+   "games_per_s_incl_startup": 133.8,
+   "peak_working_set_mb": 38.6,
+   "wall_s": 74.76,
+   "win_pct": "48.71"
+  }
+ },
+ "startup_1game_both_pods_wall_s": 0.31
+}

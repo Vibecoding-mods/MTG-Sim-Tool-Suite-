@@ -1,0 +1,380 @@
+{
+ "id": "kykar_flow_base_0929",
+ "label": "kykar_flow_base_0929",
+ "commander": "Kykar, Wind's Fury",
+ "format": "commander",
+ "cards": [
+  {
+   "name": "Kykar, Wind's Fury",
+   "count": 1
+  },
+  {
+   "name": "Adarkar Wastes",
+   "count": 1
+  },
+  {
+   "name": "Akroma's Vengeance",
+   "count": 1
+  },
+  {
+   "name": "Akroma's Will",
+   "count": 1
+  },
+  {
+   "name": "Anointed Procession",
+   "count": 1
+  },
+  {
+   "name": "Anthropological Mission",
+   "count": 1
+  },
+  {
+   "name": "Approach of the Second Sun",
+   "count": 1
+  },
+  {
+   "name": "Arcane Adaptation",
+   "count": 1
+  },
+  {
+   "name": "Arcane Bombardment",
+   "count": 1
+  },
+  {
+   "name": "Arcane Denial",
+   "count": 1
+  },
+  {
+   "name": "Arcane Signet",
+   "count": 1
+  },
+  {
+   "name": "Artist's Talent",
+   "count": 1
+  },
+  {
+   "name": "Battlefield Forge",
+   "count": 1
+  },
+  {
+   "name": "Brainstorm",
+   "count": 1
+  },
+  {
+   "name": "Burn Down the House",
+   "count": 1
+  },
+  {
+   "name": "Caretaker's Talent",
+   "count": 1
+  },
+  {
+   "name": "Cathars' Crusade",
+   "count": 1
+  },
+  {
+   "name": "Clever Concealment",
+   "count": 1
+  },
+  {
+   "name": "Clifftop Retreat",
+   "count": 1
+  },
+  {
+   "name": "Command Tower",
+   "count": 1
+  },
+  {
+   "name": "Confounding Riddle",
+   "count": 1
+  },
+  {
+   "name": "Consider",
+   "count": 1
+  },
+  {
+   "name": "Counterspell",
+   "count": 1
+  },
+  {
+   "name": "Crackle with Power",
+   "count": 1
+  },
+  {
+   "name": "Dollmaker's Shop // Porcelain Gallery",
+   "count": 1
+  },
+  {
+   "name": "Enlightened Tutor",
+   "count": 1
+  },
+  {
+   "name": "Floodfarm Verge",
+   "count": 1
+  },
+  {
+   "name": "Gamble",
+   "count": 1
+  },
+  {
+   "name": "Ghostly Prison",
+   "count": 1
+  },
+  {
+   "name": "Glacial Fortress",
+   "count": 1
+  },
+  {
+   "name": "Greater Auramancy",
+   "count": 1
+  },
+  {
+   "name": "Hallowed Fountain",
+   "count": 1
+  },
+  {
+   "name": "Harmonic Prodigy",
+   "count": 1
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "count": 1
+  },
+  {
+   "name": "Idyllic Tutor",
+   "count": 1
+  },
+  {
+   "name": "Impact Tremors",
+   "count": 1
+  },
+  {
+   "name": "Improvisation Capstone",
+   "count": 1
+  },
+  {
+   "name": "Inspiring Vantage",
+   "count": 1
+  },
+  {
+   "name": "Island",
+   "count": 1
+  },
+  {
+   "name": "Izzet Signet",
+   "count": 1
+  },
+  {
+   "name": "Jeskai Ascendancy",
+   "count": 1
+  },
+  {
+   "name": "Jin-Gitaxias, Progress Tyrant",
+   "count": 1
+  },
+  {
+   "name": "Karlach, Fury of Avernus",
+   "count": 1
+  },
+  {
+   "name": "Karn's Bastion",
+   "count": 1
+  },
+  {
+   "name": "Mindsplice Apparatus",
+   "count": 1
+  },
+  {
+   "name": "Monastery Mentor",
+   "count": 1
+  },
+  {
+   "name": "Mountain",
+   "count": 1
+  },
+  {
+   "name": "Mystic Monastery",
+   "count": 1
+  },
+  {
+   "name": "Opt",
+   "count": 1
+  },
+  {
+   "name": "Path of Ancestry",
+   "count": 1
+  },
+  {
+   "name": "Path to Exile",
+   "count": 1
+  },
+  {
+   "name": "Perch Protection",
+   "count": 1
+  },
+  {
+   "name": "Plains",
+   "count": 8
+  },
+  {
+   "name": "Ponder",
+   "count": 1
+  },
+  {
+   "name": "Propaganda",
+   "count": 1
+  },
+  {
+   "name": "Purphoros, God of the Forge",
+   "count": 1
+  },
+  {
+   "name": "Ral, Storm Conduit",
+   "count": 1
+  },
+  {
+   "name": "Raugrin Triome",
+   "count": 1
+  },
+  {
+   "name": "Reiterate",
+   "count": 1
+  },
+  {
+   "name": "Reliquary Tower",
+   "count": 1
+  },
+  {
+   "name": "Remove Enchantments",
+   "count": 1
+  },
+  {
+   "name": "Render Silent",
+   "count": 1
+  },
+  {
+   "name": "Replenish",
+   "count": 1
+  },
+  {
+   "name": "Return the Favor",
+   "count": 1
+  },
+  {
+   "name": "Rhystic Study",
+   "count": 1
+  },
+  {
+   "name": "Riverpyre Verge",
+   "count": 1
+  },
+  {
+   "name": "Roaming Throne",
+   "count": 1
+  },
+  {
+   "name": "Rumor Gatherer",
+   "count": 1
+  },
+  {
+   "name": "Sacred Foundry",
+   "count": 1
+  },
+  {
+   "name": "Sapphire Medallion",
+   "count": 1
+  },
+  {
+   "name": "Seachrome Coast",
+   "count": 1
+  },
+  {
+   "name": "Seething Song",
+   "count": 1
+  },
+  {
+   "name": "Shivan Reef",
+   "count": 1
+  },
+  {
+   "name": "Skullclamp",
+   "count": 1
+  },
+  {
+   "name": "Snapcaster Mage",
+   "count": 1
+  },
+  {
+   "name": "Sol Ring",
+   "count": 1
+  },
+  {
+   "name": "Spellseeker",
+   "count": 1
+  },
+  {
+   "name": "Spirebluff Canal",
+   "count": 1
+  },
+  {
+   "name": "Starfield of Nyx",
+   "count": 1
+  },
+  {
+   "name": "Steam Vents",
+   "count": 1
+  },
+  {
+   "name": "Stormchaser's Talent",
+   "count": 1
+  },
+  {
+   "name": "Sulfur Falls",
+   "count": 1
+  },
+  {
+   "name": "Swords to Plowshares",
+   "count": 1
+  },
+  {
+   "name": "Talisman of Creativity",
+   "count": 1
+  },
+  {
+   "name": "Talisman of Progress",
+   "count": 1
+  },
+  {
+   "name": "The Wandering Emperor",
+   "count": 1
+  },
+  {
+   "name": "Third Path Iconoclast",
+   "count": 1
+  },
+  {
+   "name": "Thought Vessel",
+   "count": 1
+  },
+  {
+   "name": "Training Center",
+   "count": 1
+  },
+  {
+   "name": "Vraska, Soul of Stone",
+   "count": 1
+  },
+  {
+   "name": "Warleader's Call",
+   "count": 1
+  },
+  {
+   "name": "Wear // Tear",
+   "count": 1
+  },
+  {
+   "name": "Wizard's Staff",
+   "count": 1
+  }
+ ]
+}

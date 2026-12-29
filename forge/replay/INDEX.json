@@ -1,0 +1,292 @@
+{
+ "generated": "2026-12-29T20:19:05.209Z",
+ "games": [
+  {
+   "seed": 400,
+   "game": 0,
+   "file": "game_400.json",
+   "kykar_seat": 0,
+   "seat_decks": [
+    "kykar_flow_base_0929",
+    "precons/brc_urza_s_iron_alliance",
+    "precons/clb_party_time",
+    "precons/ltc_riders_of_rohan"
+   ],
+   "first_player_seat": 1,
+   "winner_seat": 1,
+   "winner_deck": "precons/brc_urza_s_iron_alliance",
+   "kykar_won": false,
+   "final_turn": 45,
+   "events": 847,
+   "wall_seconds": 174.6
+  },
+  {
+   "seed": 401,
+   "game": 1,
+   "file": "game_401.json",
+   "kykar_seat": 1,
+   "seat_decks": [
+    "precons/clb_party_time",
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance"
+   ],
+   "first_player_seat": 1,
+   "winner_seat": 0,
+   "winner_deck": "precons/clb_party_time",
+   "kykar_won": false,
+   "final_turn": 39,
+   "events": 829,
+   "wall_seconds": 155.9
+  },
+  {
+   "seed": 402,
+   "game": 2,
+   "file": "game_402.json",
+   "kykar_seat": 2,
+   "seat_decks": [
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance",
+    "kykar_flow_base_0929",
+    "precons/clb_party_time"
+   ],
+   "first_player_seat": 3,
+   "winner_seat": 2,
+   "winner_deck": "kykar_flow_base_0929",
+   "kykar_won": true,
+   "final_turn": 44,
+   "events": 842,
+   "wall_seconds": 180.1
+  },
+  {
+   "seed": 403,
+   "game": 3,
+   "file": "game_403.json",
+   "kykar_seat": 3,
+   "seat_decks": [
+    "precons/brc_urza_s_iron_alliance",
+    "precons/ltc_riders_of_rohan",
+    "precons/clb_party_time",
+    "kykar_flow_base_0929"
+   ],
+   "first_player_seat": 0,
+   "winner_seat": 3,
+   "winner_deck": "kykar_flow_base_0929",
+   "kykar_won": true,
+   "final_turn": 44,
+   "events": 1029,
+   "wall_seconds": 132.3
+  },
+  {
+   "seed": 404,
+   "game": 4,
+   "file": "game_404.json",
+   "kykar_seat": 0,
+   "seat_decks": [
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan",
+    "precons/clb_party_time",
+    "precons/brc_urza_s_iron_alliance"
+   ],
+   "first_player_seat": 0,
+   "winner_seat": 2,
+   "winner_deck": "precons/clb_party_time",
+   "kykar_won": false,
+   "final_turn": 40,
+   "events": 695,
+   "wall_seconds": 121.5
+  },
+  {
+   "seed": 405,
+   "game": 5,
+   "file": "game_405.json",
+   "kykar_seat": 1,
+   "seat_decks": [
+    "precons/clb_party_time",
+    "kykar_flow_base_0929",
+    "precons/brc_urza_s_iron_alliance",
+    "precons/ltc_riders_of_rohan"
+   ],
+   "first_player_seat": 0,
+   "winner_seat": 0,
+   "winner_deck": "precons/clb_party_time",
+   "kykar_won": false,
+   "final_turn": 45,
+   "events": 1008,
+   "wall_seconds": 257.3
+  },
+  {
+   "seed": 406,
+   "game": 6,
+   "file": "game_406.json",
+   "kykar_seat": 2,
+   "seat_decks": [
+    "precons/brc_urza_s_iron_alliance",
+    "precons/clb_party_time",
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan"
+   ],
+   "first_player_seat": 2,
+   "winner_seat": 3,
+   "winner_deck": "precons/ltc_riders_of_rohan",
+   "kykar_won": false,
+   "final_turn": 40,
+   "events": 696,
+   "wall_seconds": 127.8
+  },
+  {
+   "seed": 407,
+   "game": 7,
+   "file": "game_407.json",
+   "kykar_seat": 3,
+   "seat_decks": [
+    "precons/clb_party_time",
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance",
+    "kykar_flow_base_0929"
+   ],
+   "first_player_seat": 3,
+   "winner_seat": 2,
+   "winner_deck": "precons/brc_urza_s_iron_alliance",
+   "kykar_won": false,
+   "final_turn": 43,
+   "events": 863,
+   "wall_seconds": 133.4
+  },
+  {
+   "seed": 408,
+   "game": 8,
+   "file": "game_408.json",
+   "kykar_seat": 0,
+   "seat_decks": [
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance",
+    "precons/clb_party_time"
+   ],
+   "first_player_seat": 3,
+   "winner_seat": 3,
+   "winner_deck": "precons/clb_party_time",
+   "kykar_won": false,
+   "final_turn": 37,
+   "events": 529,
+   "wall_seconds": 96.1
+  },
+  {
+   "seed": 409,
+   "game": 9,
+   "file": "game_409.json",
+   "kykar_seat": 1,
+   "seat_decks": [
+    "precons/brc_urza_s_iron_alliance",
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan",
+    "precons/clb_party_time"
+   ],
+   "first_player_seat": 3,
+   "winner_seat": 0,
+   "winner_deck": "precons/brc_urza_s_iron_alliance",
+   "kykar_won": false,
+   "final_turn": 39,
+   "events": 585,
+   "wall_seconds": 157.2
+  },
+  {
+   "seed": 410,
+   "game": 10,
+   "file": "game_410.json",
+   "kykar_seat": 2,
+   "seat_decks": [
+    "precons/ltc_riders_of_rohan",
+    "precons/clb_party_time",
+    "kykar_flow_base_0929",
+    "precons/brc_urza_s_iron_alliance"
+   ],
+   "first_player_seat": 1,
+   "winner_seat": 3,
+   "winner_deck": "precons/brc_urza_s_iron_alliance",
+   "kykar_won": false,
+   "final_turn": 39,
+   "events": 729,
+   "wall_seconds": 150.6
+  },
+  {
+   "seed": 411,
+   "game": 11,
+   "file": "game_411.json",
+   "kykar_seat": 3,
+   "seat_decks": [
+    "precons/clb_party_time",
+    "precons/brc_urza_s_iron_alliance",
+    "precons/ltc_riders_of_rohan",
+    "kykar_flow_base_0929"
+   ],
+   "first_player_seat": 2,
+   "winner_seat": 0,
+   "winner_deck": "precons/clb_party_time",
+   "kykar_won": false,
+   "final_turn": 39,
+   "events": 788,
+   "wall_seconds": 130.5
+  },
+  {
+   "seed": 412,
+   "game": 12,
+   "file": "game_412.json",
+   "kykar_seat": 0,
+   "seat_decks": [
+    "kykar_flow_base_0929",
+    "precons/brc_urza_s_iron_alliance",
+    "precons/clb_party_time",
+    "precons/ltc_riders_of_rohan"
+   ],
+   "first_player_seat": 2,
+   "winner_seat": 0,
+   "winner_deck": "kykar_flow_base_0929",
+   "kykar_won": true,
+   "final_turn": 36,
+   "events": 520,
+   "wall_seconds": 95
+  },
+  {
+   "seed": 413,
+   "game": 13,
+   "file": "game_413.json",
+   "kykar_seat": 1,
+   "seat_decks": [
+    "precons/clb_party_time",
+    "kykar_flow_base_0929",
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance"
+   ],
+   "first_player_seat": 2,
+   "winner_seat": 1,
+   "winner_deck": "kykar_flow_base_0929",
+   "kykar_won": true,
+   "final_turn": 41,
+   "events": 853,
+   "wall_seconds": 156.9
+  },
+  {
+   "seed": 414,
+   "game": 14,
+   "file": "game_414.json",
+   "kykar_seat": 2,
+   "seat_decks": [
+    "precons/ltc_riders_of_rohan",
+    "precons/brc_urza_s_iron_alliance",
+    "kykar_flow_base_0929",
+    "precons/clb_party_time"
+   ],
+   "first_player_seat": 0,
+   "winner_seat": 2,
+   "winner_deck": "kykar_flow_base_0929",
+   "kykar_won": true,
+   "final_turn": 30,
+   "events": 560,
+   "wall_seconds": 99.3
+  }
+ ],
+ "kykar_wins": 5,
+ "n": 15
+}

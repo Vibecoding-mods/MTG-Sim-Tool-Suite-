@@ -1,0 +1,764 @@
+{
+"Adarkar Wastes": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Adeline, Resplendent Cathar": {
+"colors": [
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W}{W}"
+},
+"Akroma's Vengeance": {
+"colors": [
+"W"
+],
+"generic": 4,
+"mana_cost": "{4}{W}{W}"
+},
+"Alchemist's Gambit": {
+"colors": [
+"R"
+],
+"generic": 1,
+"mana_cost": "{1}{R}{R}"
+},
+"Anointed Procession": {
+"colors": [
+"W"
+],
+"generic": 3,
+"mana_cost": "{3}{W}"
+},
+"Anthropological Mission": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Arcane Bombardment": {
+"colors": [
+"R"
+],
+"generic": 4,
+"mana_cost": "{4}{R}{R}"
+},
+"Arcane Denial": {
+"colors": [
+"U"
+],
+"generic": 1,
+"mana_cost": "{1}{U}"
+},
+"Arcane Signet": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Archmage Emeritus": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}{U}"
+},
+"Ardent Plea": {
+"colors": [
+"U",
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W}{U}"
+},
+"Battlefield Forge": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Blue Sun's Twilight": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{X}{U}{U}"
+},
+"Brainstorm": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Burn Down the House": {
+"colors": [
+"R"
+],
+"generic": 3,
+"mana_cost": "{3}{R}{R}"
+},
+"Clever Concealment": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}{W}"
+},
+"Clifftop Retreat": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Cloud Key": {
+"colors": [],
+"generic": 3,
+"mana_cost": "{3}"
+},
+"Command Tower": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Consider": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Counterspell": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}{U}"
+},
+"Crackle with Power": {
+"colors": [
+"R"
+],
+"generic": 0,
+"mana_cost": "{X}{X}{X}{R}{R}"
+},
+"Deflecting Swat": {
+"colors": [
+"R"
+],
+"generic": 2,
+"mana_cost": "{2}{R}"
+},
+"Enlightened Tutor": {
+"colors": [
+"W"
+],
+"generic": 0,
+"mana_cost": "{W}"
+},
+"Etali's Favor": {
+"colors": [
+"R"
+],
+"generic": 2,
+"mana_cost": "{2}{R}"
+},
+"Expressive Iteration": {
+"colors": [
+"R",
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}{R}"
+},
+"Fellwar Stone": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Floodfarm Verge": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Frantic Search": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Gamble": {
+"colors": [
+"R"
+],
+"generic": 0,
+"mana_cost": "{R}"
+},
+"Generous Gift": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}"
+},
+"Geological Appraiser": {
+"colors": [
+"R"
+],
+"generic": 2,
+"mana_cost": "{2}{R}{R}"
+},
+"Ghostly Prison": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}"
+},
+"Glacial Fortress": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Greater Auramancy": {
+"colors": [
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W}"
+},
+"Guttersnipe": {
+"colors": [
+"R"
+],
+"generic": 2,
+"mana_cost": "{2}{R}"
+},
+"Hallowed Fountain": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Harmonic Prodigy": {
+"colors": [
+"R"
+],
+"generic": 1,
+"mana_cost": "{1}{R}"
+},
+"Hit the Mother Lode": {
+"colors": [
+"R"
+],
+"generic": 4,
+"mana_cost": "{4}{R}{R}{R}"
+},
+"Idyllic Tutor": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}"
+},
+"Impact Tremors": {
+"colors": [
+"R"
+],
+"generic": 1,
+"mana_cost": "{1}{R}"
+},
+"Inspiring Vantage": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Izzet Signet": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Jeskai Ascendancy": {
+"colors": [
+"R",
+"U",
+"W"
+],
+"generic": 0,
+"mana_cost": "{U}{R}{W}"
+},
+"Jin-Gitaxias, Progress Tyrant": {
+"colors": [
+"U"
+],
+"generic": 5,
+"mana_cost": "{5}{U}{U}"
+},
+"Karn's Bastion": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Kykar, Wind's Fury": {
+"colors": [
+"R",
+"U",
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{U}{R}{W}"
+},
+"Mana Matrix": {
+"colors": [],
+"generic": 6,
+"mana_cost": "{6}"
+},
+"Mindsplice Apparatus": {
+"colors": [
+"U"
+],
+"generic": 3,
+"mana_cost": "{3}{U}"
+},
+"Monastery Mentor": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}"
+},
+"Mystic Monastery": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Mystic Remora": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Opt": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Path of Ancestry": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Path to Exile": {
+"colors": [
+"W"
+],
+"generic": 0,
+"mana_cost": "{W}"
+},
+"Pearl Medallion": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Propaganda": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Ral, Storm Conduit": {
+"colors": [
+"R",
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}{R}"
+},
+"Raugrin Triome": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Reiterate": {
+"colors": [
+"R"
+],
+"generic": 1,
+"mana_cost": "{1}{R}{R}"
+},
+"Reliquary Tower": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Remove Enchantments": {
+"colors": [
+"W"
+],
+"generic": 0,
+"mana_cost": "{W}"
+},
+"Render Silent": {
+"colors": [
+"U",
+"W"
+],
+"generic": 0,
+"mana_cost": "{W}{U}{U}"
+},
+"Replenish": {
+"colors": [
+"W"
+],
+"generic": 3,
+"mana_cost": "{3}{W}"
+},
+"Reverberate": {
+"colors": [
+"R"
+],
+"generic": 0,
+"mana_cost": "{R}{R}"
+},
+"Rhystic Study": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Riverpyre Verge": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Ruby Medallion": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Sacred Foundry": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Sanar, Unfinished Genius // Wild Idea": {
+"colors": [
+"R",
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}{R}"
+},
+"Sapphire Medallion": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Seachrome Coast": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Sensei's Divining Top": {
+"colors": [],
+"generic": 1,
+"mana_cost": "{1}"
+},
+"Settle the Wreckage": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}{W}"
+},
+"Shivan Reef": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Sink into Stupor // Soporific Springs": {
+"colors": [
+"U"
+],
+"generic": 1,
+"mana_cost": "{1}{U}{U}"
+},
+"Skullclamp": {
+"colors": [],
+"generic": 1,
+"mana_cost": "{1}"
+},
+"Snapcaster Mage": {
+"colors": [
+"U"
+],
+"generic": 1,
+"mana_cost": "{1}{U}"
+},
+"Sol Ring": {
+"colors": [],
+"generic": 1,
+"mana_cost": "{1}"
+},
+"Solve the Equation": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Spellseeker": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Spirebluff Canal": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Starfield Mystic": {
+"colors": [
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W}"
+},
+"Steam Vents": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Storm-Kiln Artist": {
+"colors": [
+"R"
+],
+"generic": 3,
+"mana_cost": "{3}{R}"
+},
+"Stormcaller's Boon": {
+"colors": [
+"U",
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}{U}"
+},
+"Stormchaser's Talent": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Sulfur Falls": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Swords to Plowshares": {
+"colors": [
+"W"
+],
+"generic": 0,
+"mana_cost": "{W}"
+},
+"Talisman of Creativity": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Talisman of Progress": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Temporal Mastery": {
+"colors": [
+"U"
+],
+"generic": 5,
+"mana_cost": "{5}{U}{U}"
+},
+"The Wandering Emperor": {
+"colors": [
+"W"
+],
+"generic": 2,
+"mana_cost": "{2}{W}{W}"
+},
+"Third Path Iconoclast": {
+"colors": [
+"R",
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}{R}"
+},
+"Throes of Chaos": {
+"colors": [
+"R"
+],
+"generic": 3,
+"mana_cost": "{3}{R}"
+},
+"Time Warp": {
+"colors": [
+"U"
+],
+"generic": 3,
+"mana_cost": "{3}{U}{U}"
+},
+"Training Center": {
+"colors": [],
+"generic": 0,
+"mana_cost": ""
+},
+"Trumpeting Carnosaur": {
+"colors": [
+"R"
+],
+"generic": 4,
+"mana_cost": "{4}{R}{R}"
+},
+"Vanishing": {
+"colors": [
+"U"
+],
+"generic": 0,
+"mana_cost": "{U}"
+},
+"Warleader's Call": {
+"colors": [
+"R",
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{R}{W}"
+},
+"Wear // Tear": {
+"colors": [
+"R",
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{R}"
+},
+"Young Pyromancer": {
+"colors": [
+"R"
+],
+"generic": 1,
+"mana_cost": "{1}{R}"
+},
+"Ajani's Anguish": {
+"colors": [
+"R"
+],
+"generic": 0,
+"mana_cost": "{X}{R}"
+},
+"Akroma's Will": {
+"colors": [
+"W"
+],
+"generic": 3,
+"mana_cost": "{3}{W}"
+},
+"Arcane Adaptation": {
+"colors": [
+"U"
+],
+"generic": 2,
+"mana_cost": "{2}{U}"
+},
+"Cathars' Crusade": {
+"colors": [
+"W"
+],
+"generic": 3,
+"mana_cost": "{3}{W}{W}"
+},
+"Dollmaker's Shop // Porcelain Gallery": {
+"colors": [
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W} // {4}{W}{W}"
+},
+"Expropriate": {
+"colors": [
+"U"
+],
+"generic": 7,
+"mana_cost": "{7}{U}{U}"
+},
+"Hullbreaker Horror": {
+"colors": [
+"U"
+],
+"generic": 5,
+"mana_cost": "{5}{U}{U}"
+},
+"Improvisation Capstone": {
+"colors": [
+"R"
+],
+"generic": 5,
+"mana_cost": "{5}{R}{R}"
+},
+"Perch Protection": {
+"colors": [
+"W"
+],
+"generic": 4,
+"mana_cost": "{4}{W}{W}"
+},
+"Roaming Throne": {
+"colors": [],
+"generic": 4,
+"mana_cost": "{4}"
+},
+"Rumor Gatherer": {
+"colors": [
+"W"
+],
+"generic": 1,
+"mana_cost": "{1}{W}{W}"
+},
+"Seething Song": {
+"colors": [
+"R"
+],
+"generic": 2,
+"mana_cost": "{2}{R}"
+},
+"Thought Vessel": {
+"colors": [],
+"generic": 2,
+"mana_cost": "{2}"
+},
+"Vraska, Soul of Stone": {
+"colors": [
+"R",
+"U",
+"W"
+],
+"generic": 0,
+"mana_cost": "{U}{R}{W}"
+},
+"Wizard's Staff": {
+"colors": [
+"U"
+],
+"generic": 1,
+"mana_cost": "{1}{U}"
+}
+}

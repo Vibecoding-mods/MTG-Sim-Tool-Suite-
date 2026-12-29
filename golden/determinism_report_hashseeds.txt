@@ -1,0 +1,49 @@
+eval600_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: eval600_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.67"]
+  now:      ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.50"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: eval600_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.67"]
+  now:      ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.50"]
+  DIFF hashseed=99999 rep=1 vs hashseed=0: eval600_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.67"]
+  now:      ["TTS\tKykar Flow.txt\t32.67", "Top100\tKykar Flow.txt\t48.50"]
+eval600_seed2: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: eval600_seed2.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t32.00", "Top100\tKykar Flow.txt\t50.50"]
+  now:      ["TTS\tKykar Flow.txt\t32.17", "Top100\tKykar Flow.txt\t50.50"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: eval600_seed2.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t32.00", "Top100\tKykar Flow.txt\t50.50"]
+  now:      ["TTS\tKykar Flow.txt\t32.17", "Top100\tKykar Flow.txt\t50.50"]
+  DIFF hashseed=99999 rep=1 vs hashseed=0: BXL/cnt/TTS Karlach, Fury of Avernus|animated enchantment entered: recorded=110 now=113
+eval600_seed3: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: eval600_seed3.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t28.50", "Top100\tKykar Flow.txt\t49.17"]
+  now:      ["TTS\tKykar Flow.txt\t28.50", "Top100\tKykar Flow.txt\t49.00"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: BXL/cnt/Top100 Karlach, Fury of Avernus|bombardment declined Akroma's Vengeance: recorded=4 now=5
+  DIFF hashseed=99999 rep=1 vs hashseed=0: BXL/cnt/TTS Karlach, Fury of Avernus|cast Enlightened Tutor: recorded=184 now=185
+eval600_seed4: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: eval600_seed4.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t35.17", "Top100\tKykar Flow.txt\t53.17"]
+  now:      ["TTS\tKykar Flow.txt\t35.00", "Top100\tKykar Flow.txt\t53.17"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: eval600_seed4.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t35.17", "Top100\tKykar Flow.txt\t53.17"]
+  now:      ["TTS\tKykar Flow.txt\t35.00", "Top100\tKykar Flow.txt\t53.17"]
+  DIFF hashseed=99999 rep=1 vs hashseed=0: BXL/cnt/TTS Karlach, Fury of Avernus|cast Opt: recorded=109 now=108
+base2000_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: base2000_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t31.80", "Top100\tKykar Flow.txt\t48.45"]
+  now:      ["TTS\tKykar Flow.txt\t31.85", "Top100\tKykar Flow.txt\t48.35"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: base2000_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t31.80", "Top100\tKykar Flow.txt\t48.45"]
+  now:      ["TTS\tKykar Flow.txt\t31.90", "Top100\tKykar Flow.txt\t48.35"]
+  DIFF hashseed=99999 rep=1 vs hashseed=0: base2000_seed1.stdout_lines differs:
+  recorded: ["TTS\tKykar Flow.txt\t31.80", "Top100\tKykar Flow.txt\t48.45"]
+  now:      ["TTS\tKykar Flow.txt\t31.75", "Top100\tKykar Flow.txt\t48.35"]
+add400_seed1: 5 processes (hashseeds [0, 1, 23, 99999, 0])
+  DIFF hashseed=1 rep=1 vs hashseed=0: add400_seed1.stdout_lines differs:
+  recorded: ["TTS\tlist\t35.25", "Top100\tlist\t48.00", "TTS\tAggravated Assault for Seething Song\t33.75", "Top100\tAggravated Assault for Seething Song\t54.25", "TTS\tBasic for Seething Song\t35.75", "Top100\tBasic for Seething Song\t52.50"]
+  now:      ["TTS\tlist\t35.25", "Top100\tlist\t48.00", "TTS\tAggravated Assault for Seething Song\t33.75", "Top100\tAggravated Assault for Seething Song\t54.50", "TTS\tBasic for Seething Song\t35.75", "Top100\tBasic for Seething Song\t52.75"]
+  DIFF hashseed=23 rep=1 vs hashseed=0: BXL/cnt/TTS Karlach, Fury of Avernus|cast Idyllic Tutor: recorded=269 now=268
+  DIFF hashseed=99999 rep=1 vs hashseed=0: BXL/cnt/TTS Karlach, Fury of Avernus|cast Opt: recorded=225 now=224
+DETERMINISM: 18 DIFFERENCES FOUND

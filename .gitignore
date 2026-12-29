@@ -1,0 +1,11 @@
+results/*
+!results/.gitkeep
+*.pyc
+__pycache__/
+*.out
+*.err
+backup_*/
+node_modules/
+.env
+.env.*
+forge/replay/rp_*.json
