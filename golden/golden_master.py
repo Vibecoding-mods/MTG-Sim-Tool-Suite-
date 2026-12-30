@@ -160,7 +160,7 @@ def run_all_cases(sims, deck, workers=2):
 def hash_sources(sims, files, deck):
     ents = {}
     for p in set(files) | {os.path.normcase(os.path.abspath(os.path.join(sims, "kykar_bonus.py")))}:
-        if os.path.isfile(p): ents[os.path.relpath(p, os.path.normcase(os.path.abspath(sims))).replace("\\", "/")] = sha(p)
+        if os.path.isfile(p): ents[os.path.relpath(p, os.path.normcase(os.path.abspath(sims))).replace("\\", "/").lower()] = sha(p)   # lower case: Windows normcase records names that way
     ents["DECK:" + os.path.basename(deck)] = sha(deck)
     return dict(sorted(ents.items()))
 
