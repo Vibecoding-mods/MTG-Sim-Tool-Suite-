@@ -1,6 +1,6 @@
 # Sim Suite (Kykar sim + Forge tooling)
 
-PRIVATE repo. A Python Monte Carlo sim of the "Kykar Flow" Commander deck (four-player pods), plus the scripts that compare it with real Forge games and the golden-master files that guard it against accidental behaviour changes.
+Check the repo's visibility on GitHub before adding anything sensitive: it may be public. A Python Monte Carlo sim of the "Kykar Flow" Commander deck (four-player pods), plus the scripts that compare it with real Forge games and the golden-master files that guard it against accidental behaviour changes.
 
 Requirements: Python 3.14 (3.12+ should work). No packages to install.
 

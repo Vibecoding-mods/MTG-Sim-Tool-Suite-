@@ -6,7 +6,7 @@ from collections import Counter
 A = sys.argv[:]
 sys.argv = ["x", "1", "0", "1", "q"]
 exec(open("kykar_rooms.py", encoding="utf8").read().split('if __name__ == "__main__" or True:', 1)[0])
-J = json.load(open(r"C:/Users/bruhm/AppData/Local/Temp/claude/a22485c421927d1b/5781cd58-00e4-4fe6-a7d1-72401ddf5333/scratchpad/dk_NRpQ8TQSYS77.json", encoding="utf8"))
+J = {"cards": {}}   # was a deck json in a temp folder; the unified sim takes its deck from the command line
 CUR = []
 for k, v in J["cards"].items():
     n = v["card"]["name"] if isinstance(v.get("card"), dict) else k
