@@ -1,0 +1,568 @@
+{
+ "Kykar, Wind's Fury": null,
+ "Adarkar Wastes": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Akroma's Vengeance": {
+  "mv": 6,
+  "type": "sorc",
+  "tags": [
+   "akroma_v"
+  ]
+ },
+ "Akroma's Will": {
+  "mv": 4,
+  "type": "inst",
+  "tags": [
+   "akroma",
+   "protect"
+  ]
+ },
+ "Anointed Procession": {
+  "mv": 4,
+  "type": "ench",
+  "tags": [
+   "doubler"
+  ]
+ },
+ "Anthropological Mission": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "mission"
+  ]
+ },
+ "Approach of the Second Sun": null,
+ "Arcane Adaptation": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "adapt"
+  ]
+ },
+ "Arcane Bombardment": {
+  "mv": 6,
+  "type": "ench",
+  "tags": [
+   "bombard"
+  ]
+ },
+ "Arcane Denial": {
+  "mv": 2,
+  "type": "inst",
+  "tags": [
+   "counter"
+  ]
+ },
+ "Arcane Signet": {
+  "mv": 2,
+  "type": "rock",
+  "tags": [
+   "mana1"
+  ]
+ },
+ "Artist's Talent": {
+  "mv": 2,
+  "type": "ench",
+  "tags": [
+   "nwart"
+  ]
+ },
+ "Battlefield Forge": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Brainstorm": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "cantrip"
+  ]
+ },
+ "Burn Down the House": {
+  "mv": 5,
+  "type": "sorc",
+  "tags": [
+   "burndown"
+  ]
+ },
+ "Sink into Stupor // Soporific Springs": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Cathars' Crusade": {
+  "mv": 5,
+  "type": "ench",
+  "tags": [
+   "crusade"
+  ]
+ },
+ "Clever Concealment": {
+  "mv": 4,
+  "type": "inst",
+  "tags": [
+   "convoke",
+   "protect"
+  ]
+ },
+ "Clifftop Retreat": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Command Tower": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Confounding Riddle": null,
+ "Consider": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "cantrip"
+  ]
+ },
+ "Counterspell": {
+  "mv": 2,
+  "type": "inst",
+  "tags": [
+   "counter"
+  ]
+ },
+ "Crackle with Power": {
+  "mv": 2,
+  "type": "sorc",
+  "tags": [
+   "crackle"
+  ]
+ },
+ "Dollmaker's Shop // Porcelain Gallery": {
+  "mv": 2,
+  "type": "ench",
+  "tags": [
+   "room"
+  ]
+ },
+ "Enlightened Tutor": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "tutor_ench"
+  ]
+ },
+ "Floodfarm Verge": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Gamble": {
+  "mv": 1,
+  "type": "sorc",
+  "tags": [
+   "gamble"
+  ]
+ },
+ "Ghostly Prison": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "prison"
+  ]
+ },
+ "Glacial Fortress": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Greater Auramancy": {
+  "mv": 2,
+  "type": "ench",
+  "tags": [
+   "auramancy"
+  ]
+ },
+ "Hallowed Fountain": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Harmonic Prodigy": {
+  "mv": 2,
+  "type": "creature",
+  "tags": [
+   "prodigy"
+  ]
+ },
+ "Hullbreaker Horror": {
+  "mv": 7,
+  "type": "creature",
+  "tags": [
+   "hull"
+  ]
+ },
+ "Idyllic Tutor": {
+  "mv": 3,
+  "type": "sorc",
+  "tags": [
+   "tutor_ench"
+  ]
+ },
+ "Impact Tremors": {
+  "mv": 2,
+  "type": "ench",
+  "tags": [
+   "tremors"
+  ]
+ },
+ "Improvisation Capstone": {
+  "mv": 7,
+  "type": "sorc",
+  "tags": [
+   "capstone"
+  ]
+ },
+ "Inspiring Vantage": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Island": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Izzet Signet": {
+  "mv": 2,
+  "type": "rock",
+  "tags": [
+   "mana1"
+  ]
+ },
+ "Jeskai Ascendancy": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "asc"
+  ]
+ },
+ "Jin-Gitaxias, Progress Tyrant": {
+  "mv": 7,
+  "type": "creature",
+  "tags": [
+   "jin"
+  ]
+ },
+ "Karlach, Fury of Avernus": null,
+ "Karn's Bastion": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Mindsplice Apparatus": {
+  "mv": 4,
+  "type": "art",
+  "tags": [
+   "mindsplice"
+  ]
+ },
+ "Monastery Mentor": {
+  "mv": 3,
+  "type": "creature",
+  "tags": [
+   "mentor"
+  ]
+ },
+ "Mountain": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Mystic Monastery": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Opt": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "cantrip"
+  ]
+ },
+ "Path of Ancestry": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Path to Exile": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "removal"
+  ]
+ },
+ "Perch Protection": {
+  "mv": 6,
+  "type": "inst",
+  "tags": [
+   "protect"
+  ]
+ },
+ "Plains": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Ponder": {
+  "mv": 1,
+  "type": "sorc",
+  "tags": [
+   "cantrip"
+  ]
+ },
+ "Propaganda": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "prison"
+  ]
+ },
+ "Purphoros, God of the Forge": {
+  "mv": 4,
+  "type": "ench",
+  "tags": [
+   "purph"
+  ]
+ },
+ "Ral, Storm Conduit": {
+  "mv": 4,
+  "type": "pw",
+  "tags": [
+   "ralsc"
+  ]
+ },
+ "Raugrin Triome": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Reiterate": {
+  "mv": 3,
+  "type": "inst",
+  "tags": [
+   "copy"
+  ]
+ },
+ "Reliquary Tower": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Remove Enchantments": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "slip"
+  ]
+ },
+ "Render Silent": {
+  "mv": 3,
+  "type": "inst",
+  "tags": [
+   "counter"
+  ]
+ },
+ "Replenish": {
+  "mv": 4,
+  "type": "sorc",
+  "tags": [
+   "replenish"
+  ]
+ },
+ "Return the Favor": null,
+ "Rhystic Study": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "rhystic"
+  ]
+ },
+ "Riverpyre Verge": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Roaming Throne": {
+  "mv": 4,
+  "type": "creature",
+  "tags": [
+   "throne"
+  ]
+ },
+ "Rumor Gatherer": {
+  "mv": 3,
+  "type": "creature",
+  "tags": [
+   "nwrg"
+  ]
+ },
+ "Sacred Foundry": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Sapphire Medallion": {
+  "mv": 2,
+  "type": "art",
+  "tags": []
+ },
+ "Seachrome Coast": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Seething Song": {
+  "mv": 3,
+  "type": "inst",
+  "tags": [
+   "ritual"
+  ]
+ },
+ "Shivan Reef": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Skullclamp": {
+  "mv": 1,
+  "type": "art",
+  "tags": [
+   "clamp"
+  ]
+ },
+ "Snapcaster Mage": {
+  "mv": 2,
+  "type": "creature",
+  "tags": [
+   "snap"
+  ]
+ },
+ "Sol Ring": {
+  "mv": 1,
+  "type": "rock",
+  "tags": [
+   "mana2"
+  ]
+ },
+ "Spellseeker": {
+  "mv": 3,
+  "type": "creature",
+  "tags": [
+   "seeker"
+  ]
+ },
+ "Spirebluff Canal": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Starfield of Nyx": null,
+ "Steam Vents": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Stormchaser's Talent": {
+  "mv": 1,
+  "type": "ench",
+  "tags": [
+   "talent"
+  ]
+ },
+ "Sulfur Falls": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Swords to Plowshares": {
+  "mv": 1,
+  "type": "inst",
+  "tags": [
+   "removal"
+  ]
+ },
+ "Talisman of Creativity": {
+  "mv": 2,
+  "type": "rock",
+  "tags": [
+   "mana1"
+  ]
+ },
+ "Talisman of Progress": {
+  "mv": 2,
+  "type": "rock",
+  "tags": [
+   "mana1"
+  ]
+ },
+ "The Wandering Emperor": {
+  "mv": 4,
+  "type": "pw",
+  "tags": [
+   "emperor"
+  ]
+ },
+ "Third Path Iconoclast": {
+  "mv": 2,
+  "type": "creature",
+  "tags": [
+   "icon"
+  ]
+ },
+ "Thought Vessel": {
+  "mv": 2,
+  "type": "rock",
+  "tags": [
+   "mana1"
+  ]
+ },
+ "Training Center": {
+  "mv": 0,
+  "type": "land",
+  "tags": []
+ },
+ "Vraska, Soul of Stone": {
+  "mv": 3,
+  "type": "creature",
+  "tags": [
+   "vraska"
+  ]
+ },
+ "Warleader's Call": {
+  "mv": 3,
+  "type": "ench",
+  "tags": [
+   "anthem",
+   "tremors"
+  ]
+ },
+ "Wear // Tear": {
+  "mv": 2,
+  "type": "inst",
+  "tags": [
+   "removal"
+  ]
+ },
+ "Wizard's Staff": {
+  "mv": 2,
+  "type": "art",
+  "tags": [
+   "nwstaff"
+  ]
+ }
+}

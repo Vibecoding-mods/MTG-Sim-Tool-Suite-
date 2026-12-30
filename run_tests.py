@@ -19,5 +19,16 @@ for fn, label in TESTS:
     if r.returncode:
         bad += 1
         if not lines: print(r.stderr[-1500:])
+# Suite tests (card library, deck loader, auto-tagger): plain-assert scripts run from the repo root with the repo on PYTHONPATH.
+SUITE = [("test_library.py", "card library"), ("test_deckio.py", "deck loader"), ("test_tagger.py", "auto-tagger")]
+for fn, label in SUITE:
+    env = dict(os.environ, PYTHONPATH=ROOT)
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "tests", "suite", fn)], cwd=ROOT, env=env, capture_output=True, text=True, encoding="utf8", errors="replace")
+    lines = [l for l in r.stdout.splitlines() if l.strip()]
+    print(f"{fn}  ({label}): {lines[-1] if lines else '(no output)'}   exit={r.returncode}")
+    if r.returncode:
+        bad += 1
+        print((r.stdout + r.stderr)[-1500:])
+
 print("ALL PASS" if not bad else f"{bad} test file(s) FAILED")
 sys.exit(1 if bad else 0)
