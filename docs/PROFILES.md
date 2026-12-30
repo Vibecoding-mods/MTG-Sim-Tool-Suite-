@@ -2,7 +2,7 @@
 
 Result first: three opponent decks (Urza, Party Time, Riders of Rohan) now have a measured profile built from the 15
 recorded real Forge pod games (`forge/replay/game_400..414.json`). Each deck sits in all 15 games, so n = 15 per deck.
-Intervals are wide and Forge's AI is a weak pilot. The sim is NOT changed; section 5 says how a profile would map onto it.
+Intervals are wide and Forge's AI is a weak pilot. Section 5 maps each profile onto the sim's opponent parameters (implemented as an opt-in pod, default sim output unchanged).
 
 Run: `python -m suite.profiles measure | compare | show NAME`. Tests: `python tests/suite/test_profiles.py`.
 Data: `data/profiles/<deck>.json`. Field definitions: `suite/profiles/schema.md`.
@@ -183,39 +183,55 @@ Sim parameters used: g1=0.9486832980505138, g2=2.276839915321233, ev=0.3, fb=0.1
 
 
 
-## 5. Proposal: how a profile maps onto the sim's opponent parameters (not implemented)
+## 5. Mapping profile -> sim parameters (implemented, opt-in)
 
-Goal: replace the hand-set dict (`g1 g2 ev fb wipe rem ctr combo ct gain burn exp`) by one derived from a profile,
-leaving `opp_turn` untouched. Mapping, computed from `data/profiles/<deck>.json`:
+Implemented in `suite/profiles/to_sim.py` (profile JSON -> the sim's parameter dict, each number with its source and an
+ASSUMPTION flag) and `src/kykar_meas.py` (runs the normal `kykar_bonus.py` chain, then adds the pod "MEAS" when asked).
+`opp_turn` and every other chain file are untouched, so default runs and the golden hashes are identical.
 
-| sim parameter | from the profile | rule |
-|---|---|---|
-| `g1` | `creature_power` mean at own turn 3 / 3 | net growth over rounds 1 to 3 (already includes deaths, so do not add removal on the opponent) |
-| `g2` | (`creature_power` mean at turn 8 - mean at turn 3) / 5, rounds 4 to 8 | use turn 8 not 10: n is 12 to 14 there, 2 to 8 at turn 10 |
-| `exp` | fit instead of `g2` when power at turn 8 is more than 3x power at turn 5 (Urza) | `exp` = growth / power, Urza grows about x1.7 per round between turns 5 and 8, so `exp` is roughly 0.5 to 0.7 |
-| growth noise | `sd / mean` of `creature_power` at turn 5 and 8 | the sim hard-codes 0.4; measured 0.45 to 0.81 at turn 8, so use the measured value per deck |
-| `wipe` | `wipes_per_game` / (own turns played - 4) | rolled from round `first wipe` rather than the fixed 5; `wipe_first_own_turn.min` becomes the start round |
-| wipe damage to us | `wipe_creatures_lost.kykar_mean` | what a wipe does to our board in the model (today the sim always applies full wipe handling) |
-| `rem` | `removal_on_us_per_game` / own turns played | and keep the sim's threat scaling; mark `ASSUMPTION` because Forge's AI spreads removal across all opponents |
-| `ctr` | `counterspells_per_game` / our key spells seen | use per-game rate as the per-key-spell chance only when the deck has counters (>= 0.1 per game) |
-| `gain` | mean of `curves_extra.life_gain` over turns 3 to 8 | straight copy |
-| `burn` | `player_targeted_effects_on_kykar_per_game` / own turns | drain effects aimed at us (0 for these three) |
-| `combo`, `ct` | `kill_kykar_by_N` minus what combat explains | only fill when a deck has a real combo; none of the three has |
-| new: `monarch`, `draws` | `monarch_draws_per_own_turn`, `extra_draws_per_own_turn` | an optional "opponent draws extra cards" input for Rhystic/Remora value and the `PL_POL` threat leader |
-| `ev`, `fb` | keep the archetype value | not in the replay events; needs per-attacker keywords (add `flying`, `unblockable` to the recorder's `damage_player` event) |
+Run (from anywhere; the deck path is as for `kykar_bonus.py`):
 
-Rules for using it:
-1. A profile that is `confidence: measured` replaces the archetype; sim output must then print "opponent model:
-   measured, n = 15" next to the win rate (spec Section 5).
-2. Damage should NOT be copied directly as a curve: Forge's damage to Kykar is lower than the board suggests because the AI splits attacks across three
-   defenders and holds creatures back. Use the power curve (what
-   the deck can do) and let the sim's attack-target logic decide who is hit.
-3. Do not apply both the measured net power growth and extra removal-on-opponent in the sim: the measured power already
-   includes the effect of the other decks' removal and wipes.
-4. Until n >= 24 games per deck (spec: 24 on first onboarding, 60 before trusting an absolute win rate), keep intervals
-   in the output and flag every profile-driven number as ASSUMPTION.
-5. Add a goldfish ("unpressured") curve per deck when available (section 6) as the upper envelope, and the pod curve as
-   the realistic one.
+    SIM_POD=MEAS python src/kykar_meas.py eval 5000 0 1 "decks/Kykar Flow.txt"     # only the measured pod
+    python src/kykar_meas.py eval 5000 0 1 "decks/Kykar Flow.txt" --pod ALL          # TTS, Top100 and MEAS
+    python -m suite.profiles.to_sim                                                  # print the mapping with sources
+    python tests/suite/test_to_sim.py                                                # tests (offline)
+
+Without `SIM_POD` / `--pod` the output is the same as `kykar_bonus.py`. The MEAS output line is
+`MEAS [opponent model: measured, n=15]<TAB>label<TAB>win%`. The pod is always the same three decks (Urza, Party Time,
+Riders), one seat each.
+
+Final mapping (computed from `data/profiles/*.json`; `kind` = measured, derived or archetype stand-in; **every number is
+flagged ASSUMPTION while n = 15 < 24**, per rule 4):
+
+| param | rule | Urza | Party Time | Riders | notes |
+|---|---|---|---|---|---|
+| `g1` | power turn 3 / 3 | 0.511 | 0.844 | 0.689 | measured |
+| `g2` | (power turn 8 - turn 3) / 5 | 0.000 | 3.109 | 2.315 | Urza: solved from the turn-5 constraint (>= 0) because it snowballs |
+| `exp` | bisect so P(t) = P(t-1)(1+exp) + g2 reaches turn 8; only when power turn 8 > 3x turn 5 | 0.700 | not used | not used | Urza: 21.8 vs 4.1 (5.3x). Fit reached the turn-8 power (21.8) |
+| `wipe` | wipes per game / (own turns - 4) | 0.000 | 0.079 | 0.022 | derived; the sim rolls it from round 5 |
+| `rem` | removal on us per game / own turns | 0.0133 | 0.0124 | 0.0132 | ASSUMPTION: Forge's AI spreads removal over all opponents. The sim still scales it by `min(1.5, 0.5 + threat/10)` |
+| `ctr` | per-game rate, only if >= 0.1 | 0 | 0 (rate 0.07) | 0 | below the 0.1 cut |
+| `gain` | mean of life_gain curve turns 3..8 | 0.29 | 1.25 | 0.19 | Party Time is 1.25 here; the 1.9 in section 4 averages over more turns, and the late turns dominate (4.9 at turn 8) |
+| `burn` | targeted effects on Kykar per game / own turns | 0 | 0 | 0 | none measured |
+| `combo`, `ct` | only for a real combo | 0, 99 | 0, 99 | 0, 99 | none of the three has one |
+| `ev`, `fb` | archetype stand-in (not in the replay events) | 0.40, 0.20 | 0.30, 0.15 | 0.30, 0.15 | ASSUMPTION: arti, value, aggro |
+
+Not applied (the sim cannot take them without editing `opp_turn`, so they are listed in each deck's `not_applied`):
+- growth noise: measured sd/mean at turn 8 is 0.56 / 0.81 / 0.45, the sim hard-codes 0.4;
+- first wipe round: Party Time's first wipe is own turn 4, Riders 6; the sim fixes round 5;
+- wipe damage to us (`wipe_creatures_lost.kykar_mean`): the sim's `wipe()` is unchanged;
+- monarch and extra draws (0.08 to 0.27 and 0.23 to 0.42 per own turn): `opp_turn` does not model them.
+
+Rules applied (from the earlier proposal):
+1. Output prints "opponent model: measured, n=15" next to the MEAS win rate.
+2. The power curve is used, not Forge's damage. The sim's attack-target logic decides who is hit.
+3. Removal and wipes on the opponents are NOT added on top (measured power already includes them).
+4. Until n >= 24 games per deck every profile-driven number stays flagged ASSUMPTION.
+5. Goldfish curves are still not available (section 6).
+
+Reading a MEAS result: Forge's AI is a weak pilot, spreads removal across the pod and rarely attacks Kykar early, so the
+measured pod is expected to be softer than a human table. It is not a replacement for the archetype pods; it is one more
+data point with a known bias.
 
 ## 6. What was not done
 

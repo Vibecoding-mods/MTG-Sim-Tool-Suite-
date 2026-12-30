@@ -20,7 +20,7 @@ for fn, label in TESTS:
         bad += 1
         if not lines: print(r.stderr[-1500:])
 # Suite tests (card library, deck loader, auto-tagger): plain-assert scripts run from the repo root with the repo on PYTHONPATH.
-SUITE = [("test_library.py", "card library"), ("test_deckio.py", "deck loader"), ("test_tagger.py", "auto-tagger"), ("test_profiles.py", "opponent profiles"), ("test_events.py", "events and reports")]
+SUITE = [("test_library.py", "card library"), ("test_deckio.py", "deck loader"), ("test_tagger.py", "auto-tagger"), ("test_profiles.py", "opponent profiles"), ("test_events.py", "events and reports"), ("test_to_sim.py", "profile mapping")]
 for fn, label in SUITE:
     env = dict(os.environ, PYTHONPATH=ROOT)
     r = subprocess.run([sys.executable, os.path.join(ROOT, "tests", "suite", fn)], cwd=ROOT, env=env, capture_output=True, text=True, encoding="utf8", errors="replace")
