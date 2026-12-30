@@ -94,7 +94,7 @@ def child_main(argv):
 # ---------------------------------------------------------------- parent helpers
 def sha(path):
     h = hashlib.sha256()
-    with open(path, "rb") as f: h.update(f.read())
+    with open(path, "rb") as f: h.update(f.read().replace(b"\r\n", b"\n"))   # line-ending agnostic: same hash on Windows (CRLF) and Linux (LF)
     return h.hexdigest()
 
 def clean_env(hashseed):

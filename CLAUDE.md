@@ -1,6 +1,6 @@
 # CLAUDE.md (sim-suite)
 
-- This repo is PRIVATE. Never print secrets (keys, tokens, passwords) in chat or files.
+- Treat this repo as publicly readable (visibility is the owner's call). Never print secrets (keys, tokens, passwords) in chat or files.
 - Owner likes short, plain answers. Lead with the result, explain jargon in one line.
 - Golden-master rule: no refactor before `golden/check_golden.py` passes; run it again after. Do not edit `golden/`.
 - Tests stay at 217 (bonus tests) and 55 (audit tests). Run `python run_tests.py`.
